@@ -1,0 +1,32 @@
+{
+  "id": "kino-tv-latino",
+  "name": "Kino TV Latino",
+  "version": "1.0.2",
+  "apiVersion": 3,
+  "entry": "plugin.js",
+  "description": "Canales de televisión en español desde una lista M3U autorizada, con guía XMLTV opcional.",
+  "hosts": [],
+  "capabilities": [
+    "home",
+    "resolve",
+    "channels"
+  ],
+  "liveStreamHosts": "any",
+  "settings": [
+    {
+      "key": "lista",
+      "label": "Lista M3U",
+      "type": "url",
+      "required": true
+    },
+    {
+      "key": "guia",
+      "label": "Guía XMLTV (opcional)",
+      "type": "url"
+    }
+  ],
+  "color": "#D62828",
+  "categories": [
+    "live"
+  ]
+}
